@@ -16,7 +16,8 @@ public class Ascii {
 
         // unicode
         char kr = '\u011F';
-        System.out.println(kr);
+        System.out.println(kr + '\u011F');
+
 
 
         // String a = "A";
