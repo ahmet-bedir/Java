@@ -16,14 +16,21 @@ public class Ascii {
 
         // unicode
         // System.out.println(U+011F);
-        
 
-String a = "A";
-String s = "ş";
-String c = "中";
 
-System.out.println(a.getBytes("UTF-8").length); // 1
-System.out.println(s.getBytes("UTF-8").length); // 2
-System.out.println(c.getBytes("UTF-8").length); // 3
+        // String a = "A";
+        // String s = "ş";
+        // String c = "中";
+        //
+        // System.out.println(a.getBytes("UTF-8").length); // 1
+        // System.out.println(s.getBytes("UTF-8").length); // 2
+        // System.out.println(c.getBytes("UTF-8").length); // 3
+
+        char turkce = 'ş';       // U+015F — 2 byte'a sığar
+        char cin = '中';          // U+4E2D — 2 byte'a sığar
+        char ascii = 'A';         // U+0041 — sorunsuz
+
+        System.out.println(turkce); // ş
+        System.out.println(cin);    // 中
     }
 }
