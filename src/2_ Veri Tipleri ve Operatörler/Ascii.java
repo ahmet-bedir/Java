@@ -15,7 +15,7 @@ public class Ascii {
         // System.out.println("A + 1 = " + b + " (" + (int) b + ")"); // 'B'
 
         // unicode
-        char kr = '\U+011F';
+        char kr = '\u011F';
         System.out.println(kr);
 
 
