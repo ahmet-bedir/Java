@@ -4,14 +4,26 @@ public class Ascii {
         // System.out.println(i + " : " + (char) i);
         // }
 
-        char a = 'A';
-        System.out.println(a + ": " + (int) a); // 65
+        // char a = 'A';
+        // System.out.println(a + ": " + (int) a); // 65
+        //
+        // char sifir = '0';
+        // System.out.println(sifir + ": " + (int) sifir); // 48
+        //
+        // // Karakter aritmetiği
+        // char b = (char) ('A' + 1);
+        // System.out.println("A + 1 = " + b + " (" + (int) b + ")"); // 'B'
 
-        char sifir = '0';
-        System.out.println(sifir + ": " + (int) sifir); // 48
+        // unicode
+        // System.out.println(U+011F);
+        
 
-        // Karakter aritmetiği
-        char b = (char) ('A' + 1);
-        System.out.println("A + 1 = " + b + " (" + (int) b + ")"); // 'B'
+String a = "A";
+String s = "ş";
+String c = "中";
+
+System.out.println(a.getBytes("UTF-8").length); // 1
+System.out.println(s.getBytes("UTF-8").length); // 2
+System.out.println(c.getBytes("UTF-8").length); // 3
     }
 }
