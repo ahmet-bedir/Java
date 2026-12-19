@@ -2,9 +2,9 @@ import java.util.Locale;
 
 public class Unicode {
     public static void main(String[] args) {
-        char a = '\u0041';    // 'A'
-        char sHarf = '\u015F'; // 'ş'
-        char omega = '\u03A9'; // 'Ω'
+        // char a = '\u0041';    // 'A'
+        // char sHarf = '\u015F'; // 'ş'
+        // char omega = '\u03A9'; // 'Ω'
         
         // System.out.println(a);
         // System.out.println(sHarf);
