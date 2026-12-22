@@ -1,4 +1,4 @@
-public class Giris {
+public class _1_Giris {
     static void main(String[] args) {
         String dil = "Java";
         int yas = 30;
