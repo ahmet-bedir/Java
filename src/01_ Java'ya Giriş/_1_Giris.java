@@ -87,10 +87,10 @@ JDK, Java geliştirici olarak senin indireceğin paket. İçinde her şey var:
 JDK'nın İçindekiler
 
 Araç	  Ne Yapar
-javac	 Java kaynak kodunu bytecode'a derler
+javac  	 Java kaynak kodunu bytecode'a derler
 java	  Bytecode'u çalıştırır (JVM'i başlatır)
 javadoc   Kaynak koddan API dokümantasyonu üretir
-jar	   .class dosyalarını tek bir .jar arşivine paketler
+jar	     .class dosyalarını tek bir .jar arşivine paketler
 jdb	   Java debugger — adım adım hata ayıklama
 jconsole  JVM'i izleme aracı (bellek, CPU, thread'ler)
 jshell    Java 9+ ile gelen interaktif shell (REPL)
