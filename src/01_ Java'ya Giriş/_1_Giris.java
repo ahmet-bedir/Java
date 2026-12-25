@@ -56,11 +56,23 @@ Bir .class dosyasını metin editörüyle açarsan anlamlı bir şey göremezsin
 
 ### Platform Bağımsızlık Nasıl Çalışıyor?
 
-Bytecode her yerde aynı — değişmez.
+- Bytecode her yerde aynı — değişmez.
 
-JVM her platforma özel yazılmış — Windows için ayrı JVM, Mac için ayrı JVM, Linux için ayrı JVM var.
+- JVM her platforma özel yazılmış — Windows için ayrı JVM, Mac için ayrı JVM, Linux için ayrı JVM var.
 
 Yani sen kodu bir kere yazıp bytecode'a çeviriyorsun. Sonra bu bytecode'u istediğin platforma götürüyorsun, orada kurulu JVM çalıştırıyor. Senin hiçbir şeyi değiştirmene gerek yok.
+
+            [Bytecode]
+           /    |     \
+          /     |      \
+   Windows    Linux    Mac
+     JVM       JVM     JVM
+      ↓         ↓       ↓
+   Windows    Linux    Mac
+   Makine     Makine   Makine
+   Kodu       Kodu     Kodu
+
+💡 İpucu: "Java platform bağımsızdır" derken kastedilen şu: bytecode platform bağımsızdır. JVM'in kendisi platforma bağımlıdır — her işletim sistemi için ayrı bir JVM derlenmiştir.
 
 
 ## JRE: Java Runtime Environment
@@ -110,7 +122,9 @@ public class Hesaplama {
     }
 }
 
-Bu dosyayı javac Hesaplama.java komutuyla derlediğinde, aynı dizinde Hesaplama.class dosyası oluşur. Bu .class dosyası bytecode içerir.
+Bu dosyayı `javac Hesaplama.java` komutuyla derlediğinde, aynı dizinde Hesaplama.class dosyası oluşur. Bu .class dosyası bytecode içerir.
+
+`java Hesaplama` komutu ile çalıştırılır.
 
 
 
