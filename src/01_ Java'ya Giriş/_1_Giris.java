@@ -9,7 +9,8 @@ public class _1_Giris {
 /*
 Java'da her program bir sınıf içinde yaşar ve main metodu programın başladığı yerdir. Dosya adı, sınıf adıyla (public class <sınıf_adı>) birebir aynı olmalı. Bu sınıf Giris ise dosya adı Giris.java olmak zorunda. giris.java veya javaya_giris.java olmaz. Java büyük-küçük harf duyarlıdır (case-sensitive).
 
-JVM, JRE ve JDK
+
+# JVM, JRE ve JDK
 
 En dıştaki katman JDK — her şeyi içerir. Onun içinde JRE — programları çalıştırmak için gereken her şey var. Ve en içte JVM — Java kodunu gerçekten çalıştıran motor.
 
@@ -28,7 +29,8 @@ En dıştaki katman JDK — her şeyi içerir. Onun içinde JRE — programları
 
 Eğer sadece Java programlarını çalıştırmak istiyorsan → JRE yeterli. Eğer Java programlarını yazmak ve derlemek istiyorsan → JDK kullanılır.
 
-JVM: Java Virtual Machine
+
+## JVM: Java Virtual Machine
 
 JVM, Java'nın kalbindeki motor. Adı "sanal makine" ama fiziksel bir makine değil — işletim sisteminin üzerinde çalışan bir yazılım.
 
@@ -46,5 +48,71 @@ Senin Kodun (.java)
        ↓
   Makine Kodu (CPU'nun anladığı dil)
   
+### Bytecode Nedir?
+
+Bytecode, Java'nın "evrensel dili"dir. Ne Windows'un, ne Mac'in, ne Linux'un doğal dili değildir. JVM'in anladığı özel bir format.
+
+Bir .class dosyasını metin editörüyle açarsan anlamlı bir şey göremezsin — binary veri görürsün. Ama javap komutuyla bytecode'u okunabilir hale getirebilirsin.
+
+### Platform Bağımsızlık Nasıl Çalışıyor?
+
+Bytecode her yerde aynı — değişmez.
+
+JVM her platforma özel yazılmış — Windows için ayrı JVM, Mac için ayrı JVM, Linux için ayrı JVM var.
+
+Yani sen kodu bir kere yazıp bytecode'a çeviriyorsun. Sonra bu bytecode'u istediğin platforma götürüyorsun, orada kurulu JVM çalıştırıyor. Senin hiçbir şeyi değiştirmene gerek yok.
+
+
+## JRE: Java Runtime Environment
+
+JRE = JVM + Standart Kütüphaneler.
+
+JRE, bir Java programını çalıştırmak için gereken minimum pakettir. İçinde şunlar var:
+
+- JVM — Bytecode'u çalıştıran motor
+
+- Java Sınıf Kütüphaneleri — String, ArrayList, HashMap, Math gibi temel sınıflar
+
+- Destek dosyaları — Güvenlik ayarları, zaman dilimi verileri, karakter setleri
+
+⚠️ Dikkat: Java 11'den itibaren Oracle, ayrı bir JRE dağıtımı sunmayı bıraktı. Artık JDK indiriyorsun, her şey onun içinde. Ama kavramsal olarak JRE hâlâ geçerli — JDK'nın bir alt kümesi olarak düşünebilirsin.
+
+
+## JDK: Java Development Kit
+
+JDK = JRE + Geliştirme Araçları.
+
+JDK, Java geliştirici olarak senin indireceğin paket. İçinde her şey var:
+
+JDK'nın İçindekiler
+
+Araç	  Ne Yapar
+javac	 Java kaynak kodunu bytecode'a derler
+java	  Bytecode'u çalıştırır (JVM'i başlatır)
+javadoc   Kaynak koddan API dokümantasyonu üretir
+jar	   .class dosyalarını tek bir .jar arşivine paketler
+jdb	   Java debugger — adım adım hata ayıklama
+jconsole  JVM'i izleme aracı (bellek, CPU, thread'ler)
+jshell    Java 9+ ile gelen interaktif shell (REPL)
+javap	 Bytecode'u okunabilir hale getiren decompiler
+
+### Bytecode Derinlemesine
+
+.java → .class Süreci
+Diyelim ki şu dosyayı yazdın:
+
+// Hesaplama.java
+public class Hesaplama {
+    public static void main(String[] args) {
+        int x = 10;
+        int y = 20;
+        int toplam = x + y;
+        System.out.println("Toplam: " + toplam);
+    }
+}
+
+Bu dosyayı javac Hesaplama.java komutuyla derlediğinde, aynı dizinde Hesaplama.class dosyası oluşur. Bu .class dosyası bytecode içerir.
+
+
 
 */
