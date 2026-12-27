@@ -10,7 +10,7 @@ public class _2_KonsolaYazdirma {
 
         System.out.print("Merhaba ");
         System.out.print("Dünya");
-        System.out.println("!"); // Son olarak alt satıra geç
+        System.out.println("!");  // Son olarak alt satıra geç
 
         System.out.printf("Ad: %s, Yaş: %d, Not: %.2f%n", isim, yas, not);
     }
