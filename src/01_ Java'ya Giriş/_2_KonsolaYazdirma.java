@@ -35,6 +35,6 @@ public class _2_KonsolaYazdirma {
  
 # Derleme ve Çalıştırma Süreci
 
-elloWorld.java  ──javac──>  HelloWorld.class  ──java──>  Ekran çıktısı
+HelloWorld.java  ──javac──>  HelloWorld.class  ──java──>  Ekran çıktısı
   (kaynak kod)                 (bytecode)                  "Merhaba Dünya!"
  */
