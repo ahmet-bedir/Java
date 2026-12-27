@@ -135,5 +135,59 @@ JAVA_HOME: JDK'nın kurulu olduğu dizini gösterir. Birçok araç (Maven, Gradl
 
 PATH: İşletim sisteminin komut ararken baktığı dizinler listesi. java ve javac komutlarının her yerden çalışması için JDK'nın bin dizini PATH'te olmalı.
 
+Windows'ta Ayarlama
 
+1. JAVA_HOME ayarla:
+
+Başlat → "Ortam Değişkenleri" ara → "Sistem ortam değişkenlerini düzenle" aç
+
+"Ortam Değişkenleri" butonuna tıkla
+
+"Sistem değişkenleri" bölümünde "Yeni" tıkla
+
+Değişken adı: JAVA_HOME
+
+Değişken değeri: C:\Program Files\Eclipse Adoptium\jdk-21.0.2.13-hotspot (kendi kurulum yolunu yaz)
+
+2. PATH'e ekle:
+
+Sistem değişkenlerinde Path'i bul ve "Düzenle" tıkla
+
+"Yeni" tıkla ve %JAVA_HOME%\bin ekle
+
+Tamam'a basarak kapat
+
+3. Doğrula: Yeni bir komut istemi aç (eski pencere eski değişkenleri kullanır) ve kontrol et:
+
+```
+echo %JAVA_HOME%
+# Çıktı: C:\Program Files\Eclipse Adoptium\jdk-21.0.2.13-hotspot
+
+java -version
+javac -version
+```
+
+macOS / Linux'ta Ayarlama
+
+Shell yapılandırma dosyana ekle:
+
+```
+# Bash kullanıyorsan: ~/.bashrc veya ~/.bash_profile
+# Zsh kullanıyorsan: ~/.zshrc
+
+export JAVA_HOME=/usr/lib/jvm/temurin-21-jdk-amd64   # Linux
+# veya
+export JAVA_HOME=$(/usr/libexec/java_home -v 21)      # macOS
+
+export PATH=$JAVA_HOME/bin:$PATH
+
+# Değişiklikleri uygula:
+
+source ~/.bashrc   # veyasou ~/.zshrc
+
+# Doğrula:
+echo $JAVA_HOME
+java -version
+javac -version
+⚠️ Dikkat: PATH ayarı doğru değilse, javac komutunu çalıştırdığında "command not found" hatası alırsın. Bu en sık karşılaşılan kurulum sorunudur. Böyle bir hatayla karşılaşırsan, önce PATH'i kontrol et
 */
