@@ -126,7 +126,7 @@ Bu dosyayı `javac Hesaplama.java` komutuyla derlediğinde, aynı dizinde Hesapl
 
 `java Hesaplama` komutu ile çalıştırılır.
 
-Dikkat: java Hesaplama.class değil, java Hesaplama` uzantı yazmıyorsun.
+Dikkat: `java Hesaplama.class` değil, `java Hesaplama` uzantı yazmıyorsun.
 
 
 # JAVA_HOME ve PATH Ayarları
