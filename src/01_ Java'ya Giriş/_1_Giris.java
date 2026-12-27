@@ -195,5 +195,15 @@ javac -version
 ⚠️ Dikkat: PATH ayarı doğru değilse, javac komutunu çalıştırdığında "command not found" hatası alırsın.
 
 
+## Tek Adımda Çalıştırma (Java 11+)
+
+Java 11'den itibaren tek dosyalık programları derlemeden doğrudan çalıştırabilirsin:
+
+```
+java Hesaplama.java
+```
+
+Bu komut arka planda derleyip çalıştırır. Öğrenme aşamasında çok pratik. Ama gerçek projelerde genellikle derleme ve çalıştırma ayrı adımlardır.
+
 
 */
