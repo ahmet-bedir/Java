@@ -204,6 +204,4 @@ java Hesaplama.java
 ```
 
 Bu komut arka planda derleyip çalıştırır. Öğrenme aşamasında çok pratik. Ama gerçek projelerde genellikle derleme ve çalıştırma ayrı adımlardır.
-
-
 */
