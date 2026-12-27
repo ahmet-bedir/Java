@@ -1,4 +1,5 @@
 // args argümanı programa dışarıdan değer göndermeni sağlar.
+
 /*
 public class UygArgs {
     public static void main(String[] args) {
@@ -25,6 +26,7 @@ args.length toplam argüman sayısını döndürür.
 
 
 // Birden fazla argüman gönderme.
+/*
 public class UygArgs {
     public static void main(String[] args) {
         System.out.println("Toplam argüman: " + args.length);
@@ -34,7 +36,6 @@ public class UygArgs {
     }
 }
 
-/*
 $ javac UygArgs.java
 $ java UygArgs Java çok güzel
 # Çıktı:
