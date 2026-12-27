@@ -127,5 +127,13 @@ Bu dosyayı `javac Hesaplama.java` komutuyla derlediğinde, aynı dizinde Hesapl
 `java Hesaplama` komutu ile çalıştırılır.
 
 
+# JAVA_HOME ve PATH Ayarları
+
+Kurulum sırasında otomatik ayarlanmadıysa, elle yapman gerekebilir.
+
+JAVA_HOME: JDK'nın kurulu olduğu dizini gösterir. Birçok araç (Maven, Gradle, IDE'ler) bu değişkene bakar.
+
+PATH: İşletim sisteminin komut ararken baktığı dizinler listesi. java ve javac komutlarının her yerden çalışması için JDK'nın bin dizini PATH'te olmalı.
+
 
 */
