@@ -1,4 +1,4 @@
-public class PrintfOrnegi {
+public class YazdirmaOrnekleri {
     public static void main(String[] args) {
         String isim = "Ali";
         int yas = 25;
@@ -10,8 +10,8 @@ public class PrintfOrnegi {
 
 /*
 println — Yazdırdıktan sonra, alt satıra geçer
-print — Yazdırdıktan sonra, alt satıra geçmez
 
+print — Yazdırdıktan sonra, alt satıra geçmez
 
 printf — Formatlı yazdırma
 
