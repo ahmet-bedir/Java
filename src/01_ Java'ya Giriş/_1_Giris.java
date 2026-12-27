@@ -7,7 +7,7 @@ public class _1_Giris {
     }
 }
 /*
-Java'da her program bir sınıf içinde yaşar ve main metodu programın başladığı yerdir. Dosya adı, sınıf adıyla (public class <sınıf_adı>) birebir aynı olmalı. Bu sınıf Giris ise dosya adı Giris.java olmak zorunda. giris.java veya javaya_giris.java olmaz. Java büyük-küçük harf duyarlıdır (case-sensitive).
+Java'da her program bir sınıf içinde yaşar ve main metodu programın başladığı yerdir. Dosya adı, sınıf adıyla (public class <sınıf_adı>) birebir aynı olmalı. Bu sınıf adı Giris ise dosya adı Giris.java olmak zorunda. giris.java veya javaya_giris.java olmaz. Java büyük-küçük harf duyarlıdır (case-sensitive).
 
 
 # JVM, JRE ve JDK
@@ -125,6 +125,8 @@ public class Hesaplama {
 Bu dosyayı `javac Hesaplama.java` komutuyla derlediğinde, aynı dizinde Hesaplama.class dosyası oluşur. Bu .class dosyası bytecode içerir.
 
 `java Hesaplama` komutu ile çalıştırılır.
+
+Dikkat: java Hesaplama.class değil, java Hesaplama` uzantı yazmıyorsun.
 
 
 # JAVA_HOME ve PATH Ayarları
