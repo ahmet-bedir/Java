@@ -1,4 +1,4 @@
-public class _2_KYazdirma {
+public class _2_KonsolaYazdirma {
     public static void main(String[] args) {
         String isim = "Ali";
         int yas = 25;
