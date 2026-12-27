@@ -1,5 +1,9 @@
 // args argümanı programa dışarıdan değer göndermeni sağlar.
-
+public class UygArgs {
+    public static void main(String[] args) {
+        System.out.println("Hoşgeldin");
+    }
+}
 /*
 public class UygArgs {
     public static void main(String[] args) {
