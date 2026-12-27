@@ -1,4 +1,4 @@
-public class YazdirmaOrnekleri {
+public class _2_Yazdirma {
     public static void main(String[] args) {
         String isim = "Ali";
         int yas = 25;
