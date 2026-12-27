@@ -4,24 +4,32 @@ public class _2_KonsolaYazdirma {
         int yas = 25;
         double not = 3.75;
 
+        System.out.println("Birinci satır");
+        System.out.println("İkinci satır");
+        System.out.println("Üçüncü satır");
+
+        System.out.print("Merhaba ");
+        System.out.print("Dünya");
+        System.out.println("!"); // Son olarak alt satıra geç
+
         System.out.printf("Ad: %s, Yaş: %d, Not: %.2f%n", isim, yas, not);
     }
 }
 
 /*
-println — Yazdırdıktan sonra, alt satıra geçer
-
-print — Yazdırdıktan sonra, alt satıra geçmez
-
-printf — Formatlı yazdırma
-
-%s → String (metin)
-
-%d → Integer (tam sayı)
-
-%f → Float/Double (ondalıklı sayı)
-
-%.2f → Ondalıklı sayı, virgülden sonra 2 basamak
-
-%n → Yeni satır (platform bağımsız)
-*/
+ * println — Yazdırdıktan sonra, alt satıra geçer
+ * 
+ * print — Yazdırdıktan sonra, alt satıra geçmez
+ * 
+ * printf — Formatlı yazdırma
+ * 
+ * %s → String (metin)
+ * 
+ * %d → Integer (tam sayı)
+ * 
+ * %f → Float/Double (ondalıklı sayı)
+ * 
+ * %.2f → Ondalıklı sayı, virgülden sonra 2 basamak
+ * 
+ * %n → Yeni satır (platform bağımsız)
+ */
