@@ -182,12 +182,16 @@ export JAVA_HOME=$(/usr/libexec/java_home -v 21)      # macOS
 export PATH=$JAVA_HOME/bin:$PATH
 
 # Değişiklikleri uygula:
-
-source ~/.bashrc   # veyasou ~/.zshrc
+source ~/.bashrc   # veya source ~/.zshrc
 
 # Doğrula:
 echo $JAVA_HOME
 java -version
 javac -version
-⚠️ Dikkat: PATH ayarı doğru değilse, javac komutunu çalıştırdığında "command not found" hatası alırsın. Bu en sık karşılaşılan kurulum sorunudur. Böyle bir hatayla karşılaşırsan, önce PATH'i kontrol et
+```
+
+⚠️ Dikkat: PATH ayarı doğru değilse, javac komutunu çalıştırdığında "command not found" hatası alırsın.
+
+
+
 */
