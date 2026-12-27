@@ -32,4 +32,6 @@ public class _2_KonsolaYazdirma {
  * %.2f → Ondalıklı sayı, virgülden sonra 2 basamak
  * 
  * %n → Yeni satır (platform bağımsız)
+ * 
+ * 
  */
