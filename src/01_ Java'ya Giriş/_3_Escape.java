@@ -16,7 +16,21 @@ public class _3_Escape {
         // Tek tırnak (char tipinde kullanılır)
         char cha = '\'';
         System.out.println(cha);
-
-        System.out.println(""'");
     }
 }
+
+/*
+Escape Karakterleri
+
+String içinde özel karakterler kullanmak istediğinde escape karakterleri kullanırsın. \ (backslash) ile başlarlar.
+
+En çok kullanılan escape karakterleri:
+
+Karakter	Anlamı
+\n	        Yeni satır (new line)
+\t	        Tab (sekme)
+\"	        Çift tırnak
+\\	        Backslash
+\'	        Tek tırnak
+\r	        Satır başı (carriage return)
+*/
