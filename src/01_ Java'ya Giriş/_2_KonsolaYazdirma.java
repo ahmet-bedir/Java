@@ -17,22 +17,23 @@ public class _2_KonsolaYazdirma {
 }
 
 /*
- * println — Yazdırdıktan sonra, alt satıra geçer
- * 
- * print — Yazdırdıktan sonra, alt satıra geçmez
- * 
- * printf — Formatlı yazdırma
- * 
- * %s → String (metin)
- * 
- * %d → Integer (tam sayı)
- * 
- * %f → Float/Double (ondalıklı sayı)
- * 
- * %.2f → Ondalıklı sayı, virgülden sonra 2 basamak
- * 
- * %n → Yeni satır (platform bağımsız)
+println — Yazdırdıktan sonra, alt satıra geçer
+
+print — Yazdırdıktan sonra, alt satıra geçmez
+
+printf — Formatlı yazdırma
+
+%s → String (metin)
+
+%d → Integer (tam sayı)
+
+%f → Float/Double (ondalıklı sayı)
+
+%.2f → Ondalıklı sayı, virgülden sonra 2 basamak
+
+%n → Yeni satır (platform bağımsız)
  
+
 # Derleme ve Çalıştırma Süreci
 
 HelloWorld.java  ──javac──>  HelloWorld.class  ──java──>   Ekran çıktısı
