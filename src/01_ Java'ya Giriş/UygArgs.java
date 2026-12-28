@@ -1,11 +1,11 @@
 // args argümanı programa dışarıdan değer göndermeni sağlar.
-public class UygArgs {
-    public static void main(String[] args) {
-        if (args.length == 1) {
-            System.out.println("Hoşgeldin, " + args[0]);
-        }
-    }
-}
+// public class UygArgs {
+//     public static void main(String[] args) {
+//         if (args.length == 1) {
+//             System.out.println("Hoşgeldin, " + args[0]);
+//         }
+//     }
+// }
 
 // public class UygArgs {
 //     public static void main(String[] args) {
@@ -33,14 +33,14 @@ public class UygArgs {
 
 // Birden fazla argüman gönderme Argüman sayısına göre otomatik çalışan program.
 
-// public class UygArgs {
-//     public static void main(String[] args) {
-//         System.out.println("Toplam argüman: " + args.length);
-//         for (int i = 0; i < args.length; i++) {
-//             System.out.println("args[" + i + "] = " + args[i]);
-//         }
-//     }
-// }
+public class UygArgs {
+    public static void main(String[] args) {
+        System.out.println("Toplam argüman: " + args.length);
+        for (int i = 0; i < args.length; i++) {
+            System.out.println("args[" + i + "] = " + args[i]);
+        }
+    }
+}
 
 /*
  * $ javac UygArgs.java
