@@ -4,7 +4,6 @@ public class UygArgs {
         if (args.length == 1) {
             System.out.println("Hoşgeldin, " + args[0]);
         }
-        // System.out.println("Hoşgeldin, " + args[0]);
     }
 }
 
