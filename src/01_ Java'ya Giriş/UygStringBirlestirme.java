@@ -1,4 +1,4 @@
-public class StringBirlestirme {
+public class UygStringBirlestirme {
     public static void main(String[] args) {
         String ad = "Java";
         int versiyon = 21;

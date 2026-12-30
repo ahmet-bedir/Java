@@ -1,4 +1,4 @@
-public class KisiselKart {
+public class UygKisiselKart {
     public static void main(String[] args) {
         System.out.println("╔═══════════════════════════════╗");
         System.out.println("║  İSİM: Ali Yılmaz             ║");

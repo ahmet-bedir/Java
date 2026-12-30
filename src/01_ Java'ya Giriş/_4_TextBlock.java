@@ -20,6 +20,6 @@ public class _4_TextBlock {
     }
 }
 
-// Text block """ ile başlar ve """ ile biter. İçinde \n ve \" kullanmana gerek kalmaz.
+// Text block """ ile başlar ve """ ile biter. İçinde kaçış karakterleri (\n , \"  vb.) kullanmana gerek kalmaz.
 
 
