@@ -68,8 +68,7 @@ char unicode = '\u0041'; // Unicode ile 'A'
 - `char`: Tek bir karakter saklar. Tek tırnak ile yazılır: 'A'. Çift tırnak String için kullanılır: "A"
 
 
----
-String: Metin Tipi
+## String: Metin Tipi
 
 String bir primitive tip değildir — bir sınıftır (class). Ama o kadar sık kullanılır ki, primitive tipler gibi kolayca oluşturulabilir:
 
@@ -94,8 +93,8 @@ System.out.println("İlk harf: " + tamIsim.charAt(0));  // A
 Çift tırnak arasına yazdığın her şey bir String literal'dir. Java bunu arka planda bir String nesnesi olarak oluşturur.
 
 
----
-Var Anahtar Kelimesi (Java 10+)
+# Var Anahtar Kelimesi (Java 10+)
+
 Java 10'dan itibaren lokal değişkenlerde var kullanabilirsin. Java tipi otomatik anlar:
 
 var isim = "Ali";       // Java anlar: bu String
