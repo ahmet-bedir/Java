@@ -43,6 +43,7 @@ short ortaSayi = 30000;
 int normalSayi = 2_000_000_000;    // Sayıların içinde _ (alt çizgi) kullanarak okunabilirliği artırabilirsin.
 long buyukSayi = 9_000_000_000L;   // L soneki zorunlu!
         
+
 ## Ondalıklı Sayı Tipleri
 
 Tip	     Boyut	  Hassasiyet	  Kullanım
@@ -55,10 +56,9 @@ double pi_double = 3.141592653589793;  // Varsayılan, sonek gerek yok
 float kullanırken sonuna f eklemelisin. Eklemezsen Java onu double sayar ve float değişkenine double atayamazsın (daraltıcı dönüşüm hatası).
 
 
----
-boolean ve char
+## boolean ve char
 
-boolean javaGüzelMi = true;
+boolean javaGuzelMi = true;
 boolean zor = false;
 char harf = 'J';
 char rakam = '7';        // Bu bir sayı değil, karakter!
