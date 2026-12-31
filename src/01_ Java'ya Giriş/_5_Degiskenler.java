@@ -18,6 +18,9 @@ public class _5_Degiskenler {
         var aktif = true;       // Java anlar: bu boolean
 
         System.out.println(isim.getClass().getSimpleName());  // String
+        System.out.println(yas.getClass().getSimpleName());  // 
+        System.out.println(boy.getClass().getSimpleName());  // 
+        System.out.println(aktif.getClass().getSimpleName());  // 
     }
 }
 /*
