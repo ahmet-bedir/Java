@@ -22,14 +22,14 @@ sayi = 42;       // Değer atama (assignment)
 // Veya tek satırda:
 int sayi = 42;   // Tanımlama + ilk değer atama (initialization)
 
-⚠️ Dikkat: Değer atamadan bir lokal değişkeni kullanmaya çalışırsan Java hata verir.
+⚠️ Dikkat: Değer atamadan bir lokal değişkeni kullanmaya çalışırsan Java hata verir: `variable might not have been initialized`. C/C++'tan farklı olarak Java, başlatılmamış değişken kullanmana izin vermez.
 
 
 ---
-Primitive (İlkel) Veri Tipleri
+# Primitive (İlkel) Veri Tipleri
+
 Java'da 8 tane primitive veri tipi var.
 
----
 Tam     Sayı Tipleri
 Tip	    Boyut	    Aralık	                            Kullanım
 byte	1 byte	    -128 ile 127                   	    Çok küçük sayılar, dosya verisi
