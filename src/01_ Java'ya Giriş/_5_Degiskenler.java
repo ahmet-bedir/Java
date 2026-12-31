@@ -102,6 +102,8 @@ var yas = 25;           // Java anlar: bu int
 var boy = 1.75;         // Java anlar: bu double
 var aktif = true;       // Java anlar: bu boolean
 
+System.out.println(isim.getClass().getSimpleName());  // String
+
 // var kullanınca Java, sağ taraftaki değere bakarak tipi kendisi belirler.
 
 var x;          // HATA! Başlangıç değeri olmadan var kullanamassın
