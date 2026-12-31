@@ -30,7 +30,7 @@ int sayi = 42;   // Tanımlama + ilk değer atama (initialization)
 
 Java'da 8 tane primitive veri tipi var.
 
-Tam     Sayı Tipleri
+## Tam     Sayı Tipleri
 Tip	    Boyut	    Aralık	                            Kullanım
 byte	1 byte	    -128 ile 127                   	    Çok küçük sayılar, dosya verisi
 short	2 byte	    -32,768 ile 32,767	                Nadiren kullanılır
@@ -44,7 +44,7 @@ long buyukSayi = 9_000_000_000L;   // L soneki zorunlu!
 
 
 ---
-Ondalıklı Sayı Tipleri
+## Ondalıklı Sayı Tipleri
 Tip	     Boyut	  Hassasiyet	  Kullanım
 float	 4 byte	  ~7 basamak	  Düşük hassasiyet yeterliyse
 double	 8 byte	  ~15 basamak	  Varsayılan ondalıklı tip
