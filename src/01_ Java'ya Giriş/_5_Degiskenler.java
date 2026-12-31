@@ -1,4 +1,4 @@
-public class Degiskenler {
+public class _5_Degiskenler {
     public static void main(String[] args) {
         // int yas = 25;              // Tam sayı
         // double boy = 1.75;         // Ondalıklı sayı
@@ -12,7 +12,12 @@ public class Degiskenler {
         // System.out.println("Öğrenci mi: " + ogrenciMi);
         // System.out.println("İlk harf: " + harf);
 
-        
+        var isim = "Ali";       // Java anlar: bu String
+        var yas = 25;           // Java anlar: bu int
+        var boy = 1.75;         // Java anlar: bu double
+        var aktif = true;       // Java anlar: bu boolean
+
+        System.out.println(isim.getClass().getSimpleName());  // String
     }
 }
 /*
