@@ -34,7 +34,7 @@ Java'da 8 tane primitive veri tipi var.
 Tip	    Boyut	    Aralık	                            Kullanım
 byte	1 byte	    -128 ile 127                   	    Çok küçük sayılar, dosya verisi
 short	2 byte	    -32,768 ile 32,767	                Nadiren kullanılır
-int	    4 byte      -2.1 milyar ile ≈ 2.1 milyar	    En çok kullanılan tam sayı tipi
+int	    4 byte      ≈ -2.1 milyar ile ≈ 2.1 milyar	    En çok kullanılan tam sayı tipi
 long	8 byte	    ≈ -9.2 × 10¹⁸ ile ≈ 9.2 × 10¹⁸      Çok büyük sayılar
 
 byte kucukSayi = 100;
