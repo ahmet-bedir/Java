@@ -14,7 +14,7 @@ public class Degiskenler {
     }
 }
 /*
-Değişkeni önce tanımlayıp sonra da değer atayabilirsin:
+# Değişkeni önce tanımlayıp sonra da değer atayabilirsin:
 
 int sayi;        // Tanımlama (declaration)
 sayi = 42;       // Değer atama (assignment)
